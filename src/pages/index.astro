@@ -3,17 +3,22 @@ import Header from "../components/header.astro";
 import Layout from "../layouts/layout.astro";
 import Link from "../components/link.astro";
 import Section from "../components/section.astro";
+
+const title = "Jakub Leško";
+const description = "Days since last JavaScript bug: NaN";
 ---
 
-<Layout>
-  <Header title="Jakub Leško" description="Days since last JavaScript bug: NaN" />
+<Layout description={description}>
+  <Header title={title} description={description} />
   <Section title="Work">
     <Link href="https://github.com/kubadlo">GitHub</Link>
     <Link href="https://mynteo.com/">Mynteo</Link>
   </Section>
   <Section title="Social">
     <Link href="https://bsky.app/profile/jakublesko.com">Bluesky</Link>
-    <Link href="https://mastodon.social/@kubadlo" me>Mastodon</Link>
+    <Link href="https://mastodon.social/@kubadlo" me>
+      Mastodon
+    </Link>
     <Link href="https://linkedin.com/in/jakublesko/">LinkedIn</Link>
   </Section>
 </Layout>
